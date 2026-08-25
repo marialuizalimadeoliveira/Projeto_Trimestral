@@ -1,0 +1,34 @@
+body {
+
+    background-color: #475644;
+
+}
+
+.container_verde {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px 30px 45px 15px;
+    gap: 30px;
+
+    
+}
+
+.topo_roxo {
+
+    background-color: #8982FF;
+    width: 100%;
+    height: 89px;
+
+}
+
+.centro_roxo {
+
+    background-color: #8982FF;
+    width: 795px;
+    height: 739px;
+
+}

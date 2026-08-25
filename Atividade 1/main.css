@@ -1,0 +1,48 @@
+
+.container_cores {
+
+    padding: 12px 100px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.container_tudo {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px
+
+}
+
+
+.cores_um {
+    
+    background-color: #43A3D9;
+    width: 100%;
+    height: 89px;
+}
+
+.cores_dois {
+
+    background-color: #D25C5C;
+    width: 195px;
+    height: 739px;
+
+}
+
+.cores_tres {
+
+    background-color: #3C0F0F;
+    height: 739px;
+    width: 100%
+
+}
+
+.cores_quatro {
+    background-color: #43A3D9;
+    width: 100%;
+    height: 89px;
+}

@@ -1,0 +1,64 @@
+body {
+
+    background-color: #47883D;
+
+}
+
+.container_feio {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 15px 30px 10px 13px;
+    gap: 15px;
+
+}
+
+.topo_feio {
+
+    background-color: #14123C;
+    width: 100%;
+    height: 89px;
+
+}
+
+.containerFeioso {
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.feio1 {
+
+    background-color: #14123C;
+    width: 108px;
+    height: 739px;
+
+}
+
+.feio2 {
+
+    background-color: #14123C;
+    width: 108px;
+    height: 739px;
+
+}
+
+.feio3 {
+
+    background-color: #14123C;
+    width: 108px;
+    height: 739px;
+
+}
+
+.tudofeio {
+
+    width: 100%;
+    height: 89px;
+
+    background-color: #14123C;
+
+}
